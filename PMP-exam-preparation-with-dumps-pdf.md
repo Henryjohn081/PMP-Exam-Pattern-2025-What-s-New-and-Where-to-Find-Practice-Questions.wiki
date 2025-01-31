@@ -15,6 +15,9 @@ The **PMP exam** continues to be a **computer-based test (CBT)** with a total of
 
 - **Duration**: You will have **230 minutes** to complete the exam, so time management is key.
 
+![pmp](https://github.com/user-attachments/assets/6b5dc429-f069-446e-9616-db9b239b585b)
+
+
 ## Practice Questions: Why Choose P2PCerts?
 
 To prepare effectively, practicing with realistic exam questions is critical. For high-quality **PMP practice questions** that reflect the latest exam pattern, we recommend **P2PCerts**. They offer a wide range of practice exams, including timed tests that mimic the real exam environment, helping you improve both your knowledge and time management skills.
